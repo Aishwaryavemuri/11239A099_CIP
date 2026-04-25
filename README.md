@@ -22,4 +22,4 @@ This is a secure and responsive web application built with a modern technology s
 4. In a new terminal window, move to the frontend folder: `cd frontend`
 5. Install dependencies: `npm install`
 6. Start the frontend: `npm run dev`
-7. Access the application in your browser (typically `http://localhost:5173`)
+7. Access the application in your browser (typically `http://localhost:4000`)
